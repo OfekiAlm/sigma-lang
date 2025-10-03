@@ -1,0 +1,212 @@
+~ SIGMA v0.4 - Complete Features Showcase
+~ Demonstrating conditionals, loops, functions, arrays, and OOP
+
+~ ===== CLASSES AND OBJECTS =====
+
+rizz 1000; ~ Separator - OOP Section
+
+squad Counter {
+    alpha count;
+    
+    vibes init(start) {
+        dizz.count = start;
+    }
+    
+    vibes increment() {
+        dizz.count = dizz.count + 1;
+        return dizz.count;
+    }
+    
+    vibes getCount() {
+        return dizz.count;
+    }
+}
+
+alpha counter = Counter(0);
+rizz counter.increment();
+rizz counter.increment();
+rizz counter.getCount();
+
+squad BankAccount {
+    alpha balance;
+    
+    vibes init(initial) {
+        dizz.balance = initial;
+    }
+    
+    vibes deposit(amount) {
+        dizz.balance = dizz.balance + amount;
+        return dizz.balance;
+    }
+    
+    vibes withdraw(amount) {
+        sus (dizz.balance >= amount) {
+            dizz.balance = dizz.balance - amount;
+            return noCap;
+        } else {
+            return cap;
+        }
+    }
+    
+    vibes getBalance() {
+        return dizz.balance;
+    }
+}
+
+alpha account = BankAccount(500);
+rizz account.deposit(250);
+rizz account.withdraw(100);
+rizz account.getBalance();
+
+~ ===== FUNCTIONS =====
+
+~ Simple utility functions
+vibes min(a, b) {
+    sus (a < b) {
+        return a;
+    } else {
+        return b;
+    }
+}
+
+vibes abs(x) {
+    sus (x < 0) {
+        return -x;
+    } else {
+        return x;
+    }
+}
+
+~ Recursive functions
+vibes power(base, exp) {
+    sus (exp == 0) {
+        return 1;
+    } else {
+        return base * power(base, exp - 1);
+    }
+}
+
+~ ===== ARRAY DEMO =====
+
+rizz 1000; ~ Separator
+
+~ Create array of squares
+alpha squares[10];
+alpha i = 0;
+bussin (i < 10) {
+    squares[i] = i * i;
+    alpha i = i + 1;
+}
+
+~ Print some squares
+rizz squares[5];  ~ 25
+rizz squares[9];  ~ 81
+
+~ ===== SORTING DEMO =====
+
+rizz 2000; ~ Separator
+
+~ Create unsorted array
+alpha nums[5];
+nums[0] = 64;
+nums[1] = 34;
+nums[2] = 25;
+nums[3] = 12;
+nums[4] = 22;
+
+~ Bubble sort (simplified - one pass)
+alpha sorted = 0;
+bussin (sorted == 0) {
+    alpha sorted = 1;
+    alpha j = 0;
+    bussin (j < 4) {
+        sus (nums[j] > nums[j + 1]) {
+            ~ Swap
+            alpha temp = nums[j];
+            nums[j] = nums[j + 1];
+            nums[j + 1] = temp;
+            alpha sorted = 0;
+        }
+        alpha j = j + 1;
+    }
+}
+
+~ Print sorted array
+alpha k = 0;
+bussin (k < 5) {
+    rizz nums[k];
+    alpha k = k + 1;
+}
+
+~ ===== PRIME CHECK =====
+
+rizz 3000; ~ Separator
+
+vibes isPrime(n) {
+    sus (n < 2) {
+        return 0;
+    }
+    alpha i = 2;
+    bussin (i * i <= n) {
+        sus (n - (n / i) * i == 0) {
+            return 0;
+        }
+        alpha i = i + 1;
+    }
+    return 1;
+}
+
+~ Test prime function
+rizz isPrime(17);  ~ 1 (true)
+rizz isPrime(20);  ~ 0 (false)
+
+~ ===== FIBONACCI ARRAY =====
+
+rizz 4000; ~ Separator
+
+alpha fib[15];
+fib[0] = 0;
+fib[1] = 1;
+alpha n = 2;
+bussin (n < 15) {
+    fib[n] = fib[n - 1] + fib[n - 2];
+    alpha n = n + 1;
+}
+
+~ Print some fibonacci numbers
+rizz fib[10];  ~ 55
+rizz fib[14];  ~ 377
+
+~ ===== NESTED LOOPS AND CONDITIONALS =====
+
+rizz 5000; ~ Separator
+
+~ Pattern with nested loops
+alpha row = 0;
+bussin (row < 5) {
+    alpha col = 0;
+    alpha sum = 0;
+    bussin (col <= row) {
+        alpha sum = sum + col;
+        alpha col = col + 1;
+    }
+    sus (row == 2) {
+        rizz sum;  ~ Should print 3
+    }
+    alpha row = row + 1;
+}
+
+~ ===== FINAL TESTS =====
+
+rizz 6000; ~ Separator
+
+~ Test power function
+rizz power(2, 10);  ~ 1024
+
+~ Test abs function
+rizz abs(-42);  ~ 42
+
+~ Test min function
+rizz min(100, 50);  ~ 50
+
+rizz 7000; ~ Success marker

@@ -1,0 +1,44 @@
+# Compiled binary
+sigma
+
+# Build directory
+build/
+
+# Object files
+*.o
+*.obj
+
+# Generated files from flex/bison
+lex.yy.c
+sigma.tab.c
+sigma.tab.h
+y.tab.c
+y.tab.h
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Core dumps
+core
+core.*
